@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Price watch &middot; NOTT</title>
+    <link rel="stylesheet" href="panel.css">
+  </head>
+  <body>
+    <!-- One row per watched product -->
+    <main id="watch-list" class="offers">
+      <h1>Watched offers</h1>
+      <p data-gtin="4006381333931">&euro;19.90</p>
+      <button type="button" disabled>Refresh</button>
+    </main>
+    <script type="module">
+      import { Watch } from './watch.js';
+      new Watch().start();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Build the themes
+        run: npm run build
+
+      - name: Themes match their sources
+        run: git diff --exit-code -- themes
+
+      - name: Validate keys and colors
+        run: npm run validate
+
+      - name: Contrast
+        run: npm run contrast
+
+      - name: Package
+        run: npx vsce package --out nott-theme.vsix

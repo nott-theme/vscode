@@ -1,0 +1,20 @@
+# Watch job for the shop feed
+version: 2
+defaults: &defaults
+  interval: 15m
+  timeout: 30s
+  retry: true
+
+jobs:
+  - name: price-watch
+    <<: *defaults
+    source: https://example.com/feed.csv
+    cap: 0.15
+    notify: [mail, slack]
+  - name: stock-check
+    <<: *defaults
+    enabled: false
+    note: >
+      Runs after the warehouse export,
+      once a night.
+    owner: ~

@@ -1,0 +1,30 @@
+@import url("fonts.css");
+
+:root {
+  --ground: #151517;
+  --ink: #ececf0;
+  --gap: clamp(12px, 2vw, 24px);
+}
+
+/* Offer table */
+.offers {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 8rem;
+  gap: var(--gap);
+  color: var(--ink);
+  background: var(--ground);
+}
+
+.offers > tr:nth-child(odd),
+#watch-list li::before {
+  font: 500 0.875rem/1.4 "Geist Mono", monospace;
+  transition: opacity 160ms ease-out;
+}
+
+a[href^="https://"]:hover {
+  text-decoration: underline 1px rgb(153 193 253 / 60%);
+}
+
+@media (max-width: 40em) {
+  .offers { grid-template-columns: 1fr !important; }
+}

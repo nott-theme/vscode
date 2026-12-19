@@ -1,0 +1,15 @@
+diff --git a/src/watch.ts b/src/watch.ts
+index 4c1e2a0..9b7d3f1 100644
+--- a/src/watch.ts
++++ b/src/watch.ts
+@@ -12,9 +12,10 @@ export class Watch {
+   async check(offer: Offer): Promise<boolean> {
+-    const last = this.seen.get(offer.gtin) ?? offer.price;
+-    const drift = (offer.price - last) / lst;
++    const last = this.seen.get(offer.gtin)?.offer.price ?? offer.price;
++    const drift = (offer.price - last) / last;
+     if (Math.abs(drift) < PRICE_CAP) return false;
++    this.seen.set(offer.gtin, { offer, seenAt: new Date() });
+     await notify(`${offer.gtin} moved`);
+     return true;
+   }

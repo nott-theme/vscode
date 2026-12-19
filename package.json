@@ -1,0 +1,74 @@
+{
+  "name": "nott-theme",
+  "displayName": "NOTT Theme",
+  "description": "Dark and light color themes from NOTT: Nótt for the night, Dagr for the day.",
+  "version": "1.0.0",
+  "publisher": "nott-theme",
+  "license": "MIT",
+  "author": {
+    "name": "NOTT",
+    "url": "https://nottlab.org"
+  },
+  "homepage": "https://nottlab.org/theme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nott-theme/vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nott-theme/vscode/issues"
+  },
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#151517",
+    "theme": "dark"
+  },
+  "pricing": "Free",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "nott",
+    "nótt",
+    "dagr",
+    "theme",
+    "color theme",
+    "dark theme",
+    "light theme",
+    "black",
+    "dark",
+    "light",
+    "accessible",
+    "contrast"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "NOTT Nótt",
+        "uiTheme": "vs-dark",
+        "path": "./themes/nott-color-theme.json"
+      },
+      {
+        "label": "NOTT Dagr",
+        "uiTheme": "vs",
+        "path": "./themes/dagr-color-theme.json"
+      }
+    ]
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "contrast": "node scripts/contrast.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "update-keys": "node scripts/update-keys.mjs",
+    "check": "npm run build && npm run validate && npm run contrast",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1",
+    "ovsx": "1.5.0",
+    "shiki": "4.6.1"
+  }
+}

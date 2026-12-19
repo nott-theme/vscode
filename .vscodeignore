@@ -1,0 +1,10 @@
+# The package holds the manifest, the two themes, the icon and the docs.
+# README images are served from the repository.
+**
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE
+!icon.png
+!themes/nott-color-theme.json
+!themes/dagr-color-theme.json

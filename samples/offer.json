@@ -1,0 +1,11 @@
+{
+  "gtin": "4006381333931",
+  "title": "Desk lamp, matte black",
+  "price": { "amount": 19.9, "currency": "EUR" },
+  "inStock": true,
+  "competitors": [
+    { "shop": "north", "price": 21.5, "seen": "2026-12-18T21:04:00Z" },
+    { "shop": "east", "price": null, "seen": null }
+  ],
+  "tags": ["lighting", "home\toffice"]
+}

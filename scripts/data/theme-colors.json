@@ -1,0 +1,4861 @@
+{
+  "source": "https://raw.githubusercontent.com/microsoft/vscode-docs/main/api/references/theme-color.md",
+  "approved": "12/15/2026",
+  "keys": [
+    {
+      "key": "contrastActiveBorder",
+      "section": "Contrast colors",
+      "translucent": false
+    },
+    {
+      "key": "contrastBorder",
+      "section": "Contrast colors",
+      "translucent": false
+    },
+    {
+      "key": "focusBorder",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "foreground",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "disabledForeground",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "widget.border",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "widget.shadow",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "selection.background",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "descriptionForeground",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "errorForeground",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "icon.foreground",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "sash.hoverBorder",
+      "section": "Base colors",
+      "translucent": false
+    },
+    {
+      "key": "window.activeBorder",
+      "section": "Window border",
+      "translucent": false
+    },
+    {
+      "key": "window.inactiveBorder",
+      "section": "Window border",
+      "translucent": false
+    },
+    {
+      "key": "surface.background",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "surface.foreground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "surface.border",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.border",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernPanel.border",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernSash.gripForeground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernTab.activeBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernTab.activeForeground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernTab.hoverBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernTab.hoverForeground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.activeBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.activeActionBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.activeForeground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.inactiveBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.hoverBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.hoverActionBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.hoverForeground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.activeHoverBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.activeHoverActionBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernEditorTab.selectedActionBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernActivityBar.background",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernActivityBar.inactiveBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernActivityBarItem.activeBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernActivityBarItem.activeForeground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernActivityBarItem.hoverBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernActivityBarItem.hoverForeground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernActivityBar.border",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernUI.shellBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "modernUI.inactiveShellBackground",
+      "section": "Modern UI colors",
+      "translucent": false
+    },
+    {
+      "key": "textBlockQuote.background",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "textBlockQuote.border",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "textCodeBlock.background",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "textLink.activeForeground",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "textLink.foreground",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "textPreformat.foreground",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "textPreformat.background",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "textPreformat.border",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "textSeparator.foreground",
+      "section": "Text colors",
+      "translucent": false
+    },
+    {
+      "key": "toolbar.hoverBackground",
+      "section": "Action colors",
+      "translucent": false
+    },
+    {
+      "key": "toolbar.hoverOutline",
+      "section": "Action colors",
+      "translucent": false
+    },
+    {
+      "key": "toolbar.activeBackground",
+      "section": "Action colors",
+      "translucent": false
+    },
+    {
+      "key": "editorActionList.background",
+      "section": "Action colors",
+      "translucent": false
+    },
+    {
+      "key": "editorActionList.foreground",
+      "section": "Action colors",
+      "translucent": false
+    },
+    {
+      "key": "editorActionList.focusForeground",
+      "section": "Action colors",
+      "translucent": false
+    },
+    {
+      "key": "editorActionList.focusBackground",
+      "section": "Action colors",
+      "translucent": false
+    },
+    {
+      "key": "button.background",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "button.foreground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "button.border",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "button.separator",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "button.hoverBackground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "button.secondaryForeground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "button.secondaryBackground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "button.secondaryHoverBackground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "button.secondaryBorder",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "checkbox.background",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "checkbox.foreground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "checkbox.disabled.background",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "checkbox.disabled.foreground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "checkbox.border",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "checkbox.selectBackground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "checkbox.selectBorder",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "radio.activeForeground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "radio.activeBackground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "radio.activeBorder",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "radio.inactiveForeground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "radio.inactiveBackground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "radio.inactiveBorder",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "radio.inactiveHoverBackground",
+      "section": "Button control",
+      "translucent": false
+    },
+    {
+      "key": "dropdown.background",
+      "section": "Dropdown control",
+      "translucent": false
+    },
+    {
+      "key": "dropdown.listBackground",
+      "section": "Dropdown control",
+      "translucent": false
+    },
+    {
+      "key": "dropdown.border",
+      "section": "Dropdown control",
+      "translucent": false
+    },
+    {
+      "key": "dropdown.foreground",
+      "section": "Dropdown control",
+      "translucent": false
+    },
+    {
+      "key": "input.background",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "input.border",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "input.foreground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "input.placeholderForeground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputOption.activeBackground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputOption.activeBorder",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputOption.activeForeground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputOption.hoverBackground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.errorBackground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.errorForeground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.errorBorder",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.infoBackground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.infoForeground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.infoBorder",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.warningBackground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.warningForeground",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "inputValidation.warningBorder",
+      "section": "Input control",
+      "translucent": false
+    },
+    {
+      "key": "scrollbar.background",
+      "section": "Scrollbar control",
+      "translucent": false
+    },
+    {
+      "key": "scrollbar.shadow",
+      "section": "Scrollbar control",
+      "translucent": false
+    },
+    {
+      "key": "scrollbarSlider.activeBackground",
+      "section": "Scrollbar control",
+      "translucent": false
+    },
+    {
+      "key": "scrollbarSlider.background",
+      "section": "Scrollbar control",
+      "translucent": false
+    },
+    {
+      "key": "scrollbarSlider.hoverBackground",
+      "section": "Scrollbar control",
+      "translucent": false
+    },
+    {
+      "key": "badge.foreground",
+      "section": "Badge",
+      "translucent": false
+    },
+    {
+      "key": "badge.background",
+      "section": "Badge",
+      "translucent": false
+    },
+    {
+      "key": "progressBar.background",
+      "section": "Progress bar",
+      "translucent": false
+    },
+    {
+      "key": "list.activeSelectionBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.activeSelectionForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.activeSelectionIconForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.dropBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.focusBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.focusForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.focusHighlightForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.focusOutline",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.focusAndSelectionOutline",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.highlightForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.hoverBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.hoverForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.inactiveSelectionBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.inactiveSelectionForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.inactiveSelectionIconForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.inactiveFocusBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.inactiveFocusOutline",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.invalidItemForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.errorForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.warningForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "listFilterWidget.background",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "listFilterWidget.outline",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "listFilterWidget.noMatchesOutline",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "listFilterWidget.shadow",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.filterMatchBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.filterMatchBorder",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.deemphasizedForeground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "list.dropBetweenBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "tree.indentGuidesStroke",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "tree.inactiveIndentGuidesStroke",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "tree.tableColumnsBorder",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "tree.tableOddRowsBackground",
+      "section": "Lists and trees",
+      "translucent": false
+    },
+    {
+      "key": "activityBar.background",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBar.dropBorder",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBar.foreground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBar.inactiveForeground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBar.border",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBarBadge.background",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBarBadge.foreground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBar.activeBorder",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBar.activeBackground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBar.activeFocusBorder",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBarTop.foreground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBarTop.activeBorder",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBarTop.inactiveForeground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBarTop.dropBorder",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBarTop.background",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityBarTop.activeBackground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityWarningBadge.foreground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityWarningBadge.background",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityErrorBadge.foreground",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "activityErrorBadge.background",
+      "section": "Activity Bar",
+      "translucent": false
+    },
+    {
+      "key": "profileBadge.background",
+      "section": "Profiles",
+      "translucent": false
+    },
+    {
+      "key": "profileBadge.foreground",
+      "section": "Profiles",
+      "translucent": false
+    },
+    {
+      "key": "profiles.sashBorder",
+      "section": "Profiles",
+      "translucent": false
+    },
+    {
+      "key": "sideBar.background",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBar.foreground",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBar.border",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBar.dropBackground",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarTitle.foreground",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarSectionHeader.background",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarSectionHeader.foreground",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarSectionHeader.border",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarActivityBarTop.border",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarTitle.background",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarTitle.border",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarStickyScroll.background",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarStickyScroll.border",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "sideBarStickyScroll.shadow",
+      "section": "Side Bar",
+      "translucent": false
+    },
+    {
+      "key": "minimap.findMatchHighlight",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimap.selectionHighlight",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimap.errorHighlight",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimap.warningHighlight",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimap.background",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimap.selectionOccurrenceHighlight",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimap.foregroundOpacity",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimap.infoHighlight",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimap.chatEditHighlight",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimapSlider.background",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimapSlider.hoverBackground",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimapSlider.activeBackground",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimapGutter.addedBackground",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimapGutter.modifiedBackground",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "minimapGutter.deletedBackground",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "editorMinimap.inlineChatInserted",
+      "section": "Minimap",
+      "translucent": false
+    },
+    {
+      "key": "editorGroup.border",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroup.dropBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroupHeader.noTabsBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroupHeader.tabsBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroupHeader.tabsBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroupHeader.border",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroup.emptyBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroup.focusedEmptyBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroup.dropIntoPromptForeground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroup.dropIntoPromptBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorGroup.dropIntoPromptBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.activeBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedActiveBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.activeForeground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.border",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.activeBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.selectedBorderTop",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.selectedBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.selectedForeground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.dragAndDropBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedActiveBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.activeBorderTop",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedActiveBorderTop",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.lastPinnedBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.inactiveBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedInactiveBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.inactiveForeground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedActiveForeground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedInactiveForeground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.hoverBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedHoverBackground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.hoverForeground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedHoverForeground",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.hoverBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedHoverBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.activeModifiedBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.inactiveModifiedBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedActiveModifiedBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "tab.unfocusedInactiveModifiedBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editorPane.background",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "sideBySideEditor.horizontalBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "sideBySideEditor.verticalBorder",
+      "section": "Editor Groups & Tabs",
+      "translucent": false
+    },
+    {
+      "key": "editor.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorLineNumber.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorLineNumber.activeForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorLineNumber.dimmedForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorCursor.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorCursor.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMultiCursor.primary.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMultiCursor.primary.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMultiCursor.secondary.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMultiCursor.secondary.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.placeholder.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.compositionBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.selectionBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.selectionForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.inactiveSelectionBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.selectionHighlightBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.selectionHighlightBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.wordHighlightBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.wordHighlightBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.wordHighlightStrongBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.wordHighlightStrongBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.wordHighlightTextBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.wordHighlightTextBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.findMatchBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.findMatchForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.findMatchHighlightForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.findMatchHighlightBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.findRangeHighlightBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.findMatchBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.findMatchHighlightBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.findRangeHighlightBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "search.resultsInfoForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "searchEditor.findMatchBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "searchEditor.findMatchBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "searchEditor.textInputBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.hoverHighlightBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.lineHighlightBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.inactiveLineHighlightBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.lineHighlightBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorUnicodeHighlight.border",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorUnicodeHighlight.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorLink.activeForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.rangeHighlightBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.rangeHighlightBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.symbolHighlightBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.symbolHighlightBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorWhitespace.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.background1",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.background2",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.background3",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.background4",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.background5",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.background6",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.activeBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.activeBackground1",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.activeBackground2",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.activeBackground3",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.activeBackground4",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.activeBackground5",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorIndentGuide.activeBackground6",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorInlayHint.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorInlayHint.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorInlayHint.typeForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorInlayHint.typeBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorInlayHint.parameterForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorInlayHint.parameterBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorRuler.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.linkedEditingBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorCodeLens.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorLightBulb.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorLightBulbAutoFix.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorLightBulbAi.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketMatch.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketMatch.border",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketMatch.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketHighlight.foreground1",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketHighlight.foreground2",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketHighlight.foreground3",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketHighlight.foreground4",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketHighlight.foreground5",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketHighlight.foreground6",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketHighlight.unexpectedBracket.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.activeBackground1",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.activeBackground2",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.activeBackground3",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.activeBackground4",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.activeBackground5",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.activeBackground6",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.background1",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.background2",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.background3",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.background4",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.background5",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorBracketPairGuide.background6",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.foldBackground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editor.foldPlaceholderForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.border",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.findMatchForeground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorOverviewRuler.rangeHighlightForeground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorOverviewRuler.selectionHighlightForeground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorOverviewRuler.wordHighlightForeground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorOverviewRuler.wordHighlightStrongForeground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorOverviewRuler.wordHighlightTextForeground",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorOverviewRuler.modifiedForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.addedForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.deletedForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.errorForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.warningForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.infoForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.bracketMatchForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.inlineChatInserted",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.inlineChatRemoved",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.commentDraftForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorError.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorError.border",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorError.background",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorWarning.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorWarning.border",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorWarning.background",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorInfo.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorInfo.border",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorInfo.background",
+      "section": "Editor colors",
+      "translucent": true
+    },
+    {
+      "key": "editorHint.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorHint.border",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "problemsErrorIcon.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "problemsWarningIcon.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "problemsInfoIcon.foreground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorUnnecessaryCode.border",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorUnnecessaryCode.opacity",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.modifiedBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.modifiedSecondaryBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.addedBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.addedSecondaryBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.deletedBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.deletedSecondaryBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.commentRangeForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.commentGlyphForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.commentUnresolvedGlyphForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.foldingControlForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.itemGlyphForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.itemBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGutter.commentDraftGlyphForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorCommentsWidget.resolvedBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorCommentsWidget.unresolvedBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorCommentsWidget.rangeBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorCommentsWidget.rangeActiveBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "editorCommentsWidget.replyInputBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.primaryBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.primaryForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.primaryBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.secondaryBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.secondaryForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.secondaryBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.successfulBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.successfulForeground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.successfulBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.gutterIndicator.background",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.originalBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.modifiedBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.originalChangedLineBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.originalChangedTextBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.modifiedChangedLineBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.modifiedChangedTextBackground",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.originalBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.modifiedBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.tabWillAcceptModifiedBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineEdit.tabWillAcceptOriginalBorder",
+      "section": "Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.insertedTextBackground",
+      "section": "Diff editor colors",
+      "translucent": true
+    },
+    {
+      "key": "diffEditor.insertedTextBorder",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.removedTextBackground",
+      "section": "Diff editor colors",
+      "translucent": true
+    },
+    {
+      "key": "diffEditor.removedTextBorder",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.border",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.diagonalFill",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.insertedLineBackground",
+      "section": "Diff editor colors",
+      "translucent": true
+    },
+    {
+      "key": "diffEditor.removedLineBackground",
+      "section": "Diff editor colors",
+      "translucent": true
+    },
+    {
+      "key": "diffEditorGutter.insertedLineBackground",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditorGutter.removedLineBackground",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditorOverview.insertedForeground",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditorOverview.removedForeground",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.unchangedRegionBackground",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.unchangedRegionForeground",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.unchangedRegionShadow",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.unchangedCodeBackground",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.move.border",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "diffEditor.moveActive.border",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "multiDiffEditor.headerBackground",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "multiDiffEditor.background",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "multiDiffEditor.border",
+      "section": "Diff editor colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.requestBorder",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.requestBackground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.slashCommandBackground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.slashCommandForeground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.avatarBackground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.avatarForeground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.editedFileForeground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.linesAddedForeground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.linesRemovedForeground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.requestCodeBorder",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.requestBubbleBackground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.requestBubbleHoverBackground",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.checkpointSeparator",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chat.thinkingShimmer",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "chatManagement.sashBorder",
+      "section": "Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "agents.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsPanel.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsPanel.foreground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsPanel.border",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsCard.border",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsBottomPanel.border",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsGradient.tintColor",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentFeedbackEditorWidget.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentFeedbackEditorWidget.border",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentFeedbackInputWidget.border",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsUpdateButton.downloadingBackground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsUpdateButton.downloadedBackground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsChatInput.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsChatInput.foreground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsChatInput.border",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsChatInput.focusBorder",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsChatInput.placeholderForeground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsNewSessionButton.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsNewSessionButton.foreground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsNewSessionButton.border",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsNewSessionButton.hoverBackground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsBadge.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsBadge.foreground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsUnreadBadge.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsUnreadBadge.foreground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "activeSessionView.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "inactiveSessionView.background",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "activeSessionView.foreground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "inactiveSessionView.foreground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsMobileDiff.addedForeground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsMobileDiff.modifiedForeground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "agentsMobileDiff.deletedForeground",
+      "section": "Agent sessions colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChat.background",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChat.foreground",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChat.border",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChat.shadow",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChatInput.border",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChatInput.focusBorder",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChatInput.placeholderForeground",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChatInput.background",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChatDiff.inserted",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "inlineChatDiff.removed",
+      "section": "Inline Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "interactive.activeCodeBorder",
+      "section": "Panel Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "interactive.inactiveCodeBorder",
+      "section": "Panel Chat colors",
+      "translucent": false
+    },
+    {
+      "key": "editorWidget.foreground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorWidget.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorWidget.border",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorWidget.resizeBorder",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidget.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidget.border",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidget.foreground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidget.focusHighlightForeground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidget.highlightForeground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidget.selectedBackground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidget.selectedForeground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidget.selectedIconForeground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorSuggestWidgetStatus.foreground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorHoverWidget.foreground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorHoverWidget.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorHoverWidget.border",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorHoverWidget.highlightForeground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorHoverWidget.statusBarBackground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGhostText.border",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGhostText.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorGhostText.foreground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorStickyScroll.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorStickyScroll.border",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorStickyScroll.shadow",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorStickyScrollGutter.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorStickyScrollHover.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "debugExceptionWidget.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "debugExceptionWidget.border",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMarkerNavigation.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMarkerNavigationError.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMarkerNavigationWarning.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMarkerNavigationInfo.background",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMarkerNavigationError.headerBackground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMarkerNavigationWarning.headerBackground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "editorMarkerNavigationInfo.headerBackground",
+      "section": "Editor widget colors",
+      "translucent": false
+    },
+    {
+      "key": "peekView.border",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewEditor.background",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewEditorGutter.background",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewEditor.matchHighlightBackground",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewEditor.matchHighlightBorder",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewResult.background",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewResult.fileForeground",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewResult.lineForeground",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewResult.matchHighlightBackground",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewResult.selectionBackground",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewResult.selectionForeground",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewTitle.background",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewTitleDescription.foreground",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewTitleLabel.foreground",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewEditorStickyScroll.background",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "peekViewEditorStickyScrollGutter.background",
+      "section": "Peek view colors",
+      "translucent": false
+    },
+    {
+      "key": "merge.currentHeaderBackground",
+      "section": "Merge conflicts colors",
+      "translucent": true
+    },
+    {
+      "key": "merge.currentContentBackground",
+      "section": "Merge conflicts colors",
+      "translucent": true
+    },
+    {
+      "key": "merge.incomingHeaderBackground",
+      "section": "Merge conflicts colors",
+      "translucent": true
+    },
+    {
+      "key": "merge.incomingContentBackground",
+      "section": "Merge conflicts colors",
+      "translucent": true
+    },
+    {
+      "key": "merge.border",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "merge.commonContentBackground",
+      "section": "Merge conflicts colors",
+      "translucent": true
+    },
+    {
+      "key": "merge.commonHeaderBackground",
+      "section": "Merge conflicts colors",
+      "translucent": true
+    },
+    {
+      "key": "editorOverviewRuler.currentContentForeground",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.incomingContentForeground",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.commonContentForeground",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.commentForeground",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "editorOverviewRuler.commentUnresolvedForeground",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.change.background",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.change.word.background",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflict.unhandledUnfocused.border",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflict.unhandledFocused.border",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflict.handledUnfocused.border",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflict.handledFocused.border",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflict.handled.minimapOverViewRuler",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflict.unhandled.minimapOverViewRuler",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflictingLines.background",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.changeBase.background",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.changeBase.word.background",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflict.input1.background",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "mergeEditor.conflict.input2.background",
+      "section": "Merge conflicts colors",
+      "translucent": false
+    },
+    {
+      "key": "panel.background",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panel.border",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panel.dropBorder",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelTitle.activeBorder",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelTitle.activeForeground",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelTitle.inactiveForeground",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelTitle.border",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelTitleBadge.background",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelTitleBadge.foreground",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelInput.border",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelSection.border",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelSection.dropBackground",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelSectionHeader.background",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelSectionHeader.foreground",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelStickyScroll.background",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelStickyScroll.border",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelStickyScroll.shadow",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "panelSectionHeader.border",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "outputView.background",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "outputViewStickyScroll.background",
+      "section": "Panel colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.background",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.foreground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.border",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.debuggingBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.debuggingForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.debuggingBorder",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.noFolderForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.noFolderBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.noFolderBorder",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.activeBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.hoverForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.hoverBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.prominentForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.prominentBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.prominentHoverForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.prominentHoverBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.remoteBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.remoteForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.remoteHoverBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.remoteHoverForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.errorBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.errorForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.errorHoverBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.errorHoverForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.warningBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.warningForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.warningHoverBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.warningHoverForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.compactHoverBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.focusBorder",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBar.focusBorder",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.offlineBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.offlineForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.offlineHoverForeground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "statusBarItem.offlineHoverBackground",
+      "section": "Status Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "titleBar.activeBackground",
+      "section": "Title Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "titleBar.activeForeground",
+      "section": "Title Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "titleBar.inactiveBackground",
+      "section": "Title Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "titleBar.inactiveForeground",
+      "section": "Title Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "titleBar.border",
+      "section": "Title Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menubar.selectionForeground",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menubar.selectionBackground",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menubar.selectionBorder",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menu.foreground",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menu.background",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menu.selectionForeground",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menu.selectionBackground",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menu.selectionBorder",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menu.separatorBackground",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "menu.border",
+      "section": "Menu Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.foreground",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.activeForeground",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.background",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.activeBackground",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.border",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.inactiveForeground",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.inactiveBorder",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.activeBorder",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "commandCenter.debuggingBackground",
+      "section": "Command Center colors",
+      "translucent": false
+    },
+    {
+      "key": "notificationCenter.border",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notificationCenterHeader.foreground",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notificationCenterHeader.background",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notificationToast.border",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notifications.foreground",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notifications.background",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notifications.border",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notificationLink.foreground",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notificationsErrorIcon.foreground",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notificationsWarningIcon.foreground",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "notificationsInfoIcon.foreground",
+      "section": "Notification colors",
+      "translucent": false
+    },
+    {
+      "key": "banner.background",
+      "section": "Banner colors",
+      "translucent": false
+    },
+    {
+      "key": "banner.foreground",
+      "section": "Banner colors",
+      "translucent": false
+    },
+    {
+      "key": "banner.iconForeground",
+      "section": "Banner colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionButton.prominentForeground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionButton.prominentBackground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionButton.prominentHoverBackground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionButton.background",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionButton.foreground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionButton.hoverBackground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionButton.separator",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionButton.border",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionBadge.remoteBackground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionBadge.remoteForeground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionIcon.starForeground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionIcon.verifiedForeground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionIcon.preReleaseForeground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionIcon.sponsorForeground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "extensionIcon.privateForeground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "mcpIcon.starForeground",
+      "section": "Extensions colors",
+      "translucent": false
+    },
+    {
+      "key": "pickerGroup.border",
+      "section": "Quick picker colors",
+      "translucent": false
+    },
+    {
+      "key": "pickerGroup.foreground",
+      "section": "Quick picker colors",
+      "translucent": false
+    },
+    {
+      "key": "quickInput.background",
+      "section": "Quick picker colors",
+      "translucent": false
+    },
+    {
+      "key": "quickInput.foreground",
+      "section": "Quick picker colors",
+      "translucent": false
+    },
+    {
+      "key": "quickInputList.focusBackground",
+      "section": "Quick picker colors",
+      "translucent": false
+    },
+    {
+      "key": "quickInputList.focusForeground",
+      "section": "Quick picker colors",
+      "translucent": false
+    },
+    {
+      "key": "quickInputList.focusIconForeground",
+      "section": "Quick picker colors",
+      "translucent": false
+    },
+    {
+      "key": "quickInputTitle.background",
+      "section": "Quick picker colors",
+      "translucent": false
+    },
+    {
+      "key": "keybindingLabel.background",
+      "section": "Keybinding label colors",
+      "translucent": false
+    },
+    {
+      "key": "keybindingLabel.foreground",
+      "section": "Keybinding label colors",
+      "translucent": false
+    },
+    {
+      "key": "keybindingLabel.border",
+      "section": "Keybinding label colors",
+      "translucent": false
+    },
+    {
+      "key": "keybindingLabel.bottomBorder",
+      "section": "Keybinding label colors",
+      "translucent": false
+    },
+    {
+      "key": "keybindingTable.headerBackground",
+      "section": "Keyboard shortcut table colors",
+      "translucent": false
+    },
+    {
+      "key": "keybindingTable.rowsBackground",
+      "section": "Keyboard shortcut table colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.background",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.border",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.foreground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBlack",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBlue",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBrightBlack",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBrightBlue",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBrightCyan",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBrightGreen",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBrightMagenta",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBrightRed",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBrightWhite",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiBrightYellow",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiCyan",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiGreen",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiMagenta",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiRed",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiWhite",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.ansiYellow",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.selectionBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.selectionForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.inactiveSelectionBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.findMatchBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": true
+    },
+    {
+      "key": "terminal.findMatchBorder",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.findMatchHighlightBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": true
+    },
+    {
+      "key": "terminal.findMatchHighlightBorder",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.hoverHighlightBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalCursor.background",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalCursor.foreground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.dropBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.tab.activeBorder",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalCommandDecoration.defaultBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalCommandDecoration.successBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalCommandDecoration.errorBackground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalOverviewRuler.cursorForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalOverviewRuler.findMatchForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalStickyScroll.background",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalStickyScroll.border",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalStickyScrollHover.background",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminal.initialHintForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalOverviewRuler.border",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalCommandGuide.foreground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.aliasForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.branchForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.commitForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.flagForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.optionForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.optionValueForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.methodForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.argumentForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.inlineSuggestionForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.fileForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.folderForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.pullRequestDoneForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.pullRequestForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.remoteForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.stashForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.symbolText",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.symbolicLinkFileForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.symbolicLinkFolderForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "terminalSymbolIcon.tagForeground",
+      "section": "Integrated Terminal colors",
+      "translucent": false
+    },
+    {
+      "key": "debugToolBar.background",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugToolBar.border",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.stackFrameHighlightBackground",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.focusedStackFrameHighlightBackground",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.inlineValuesForeground",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.inlineValuesBackground",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugView.exceptionLabelForeground",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugView.exceptionLabelBackground",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugView.stateLabelForeground",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugView.stateLabelBackground",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugView.valueChangedHighlight",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugTokenExpression.name",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugTokenExpression.value",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugTokenExpression.string",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugTokenExpression.boolean",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugTokenExpression.number",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugTokenExpression.error",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "debugTokenExpression.type",
+      "section": "Debug colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.runAction",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconErrored",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconFailed",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconPassed",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconQueued",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconUnset",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconSkipped",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconErrored.retired",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconFailed.retired",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconPassed.retired",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconQueued.retired",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconUnset.retired",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.iconSkipped.retired",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.peekBorder",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.peekHeaderBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.message.error.lineBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.message.info.decorationForeground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.message.info.lineBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.messagePeekBorder",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.messagePeekHeaderBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.coveredBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.coveredBorder",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.coveredGutterBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.uncoveredBranchBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.uncoveredBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.uncoveredBorder",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.uncoveredGutterBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.coverCountBadgeBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.coverCountBadgeForeground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.message.error.badgeBackground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.message.error.badgeBorder",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "testing.message.error.badgeForeground",
+      "section": "Testing colors",
+      "translucent": false
+    },
+    {
+      "key": "welcomePage.background",
+      "section": "Welcome page colors",
+      "translucent": false
+    },
+    {
+      "key": "welcomePage.progress.background",
+      "section": "Welcome page colors",
+      "translucent": false
+    },
+    {
+      "key": "welcomePage.progress.foreground",
+      "section": "Welcome page colors",
+      "translucent": false
+    },
+    {
+      "key": "welcomePage.tileBackground",
+      "section": "Welcome page colors",
+      "translucent": false
+    },
+    {
+      "key": "welcomePage.tileHoverBackground",
+      "section": "Welcome page colors",
+      "translucent": false
+    },
+    {
+      "key": "welcomePage.tileBorder",
+      "section": "Welcome page colors",
+      "translucent": false
+    },
+    {
+      "key": "walkThrough.embeddedEditorBackground",
+      "section": "Welcome page colors",
+      "translucent": false
+    },
+    {
+      "key": "walkthrough.stepTitle.foreground",
+      "section": "Welcome page colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.addedResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.modifiedResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.deletedResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.renamedResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.stageModifiedResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.stageDeletedResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.untrackedResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.ignoredResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.conflictingResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "gitDecoration.submoduleResourceForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "git.blame.editorDecorationForeground",
+      "section": "Git colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.historyItemHoverLabelForeground",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.foreground1",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.foreground2",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.foreground3",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.foreground4",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.foreground5",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.historyItemHoverAdditionsForeground",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.historyItemHoverDeletionsForeground",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.historyItemRefColor",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.historyItemRemoteRefColor",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.historyItemBaseRefColor",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.historyItemHoverDefaultLabelForeground",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "scmGraph.historyItemHoverDefaultLabelBackground",
+      "section": "Source Control Graph colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.headerForeground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.modifiedItemIndicator",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.dropdownBackground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.dropdownForeground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.dropdownBorder",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.dropdownListBorder",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.checkboxBackground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.checkboxForeground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.checkboxBorder",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.rowHoverBackground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.textInputBackground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.textInputForeground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.textInputBorder",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.numberInputBackground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.numberInputForeground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.numberInputBorder",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.focusedRowBackground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.focusedRowBorder",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.headerBorder",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.sashBorder",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "settings.settingsHeaderHoverForeground",
+      "section": "Settings Editor colors",
+      "translucent": false
+    },
+    {
+      "key": "breadcrumb.foreground",
+      "section": "Breadcrumbs colors",
+      "translucent": false
+    },
+    {
+      "key": "breadcrumb.background",
+      "section": "Breadcrumbs colors",
+      "translucent": false
+    },
+    {
+      "key": "breadcrumb.focusForeground",
+      "section": "Breadcrumbs colors",
+      "translucent": false
+    },
+    {
+      "key": "breadcrumb.activeSelectionForeground",
+      "section": "Breadcrumbs colors",
+      "translucent": false
+    },
+    {
+      "key": "breadcrumbPicker.background",
+      "section": "Breadcrumbs colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.snippetTabstopHighlightBackground",
+      "section": "Snippets colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.snippetTabstopHighlightBorder",
+      "section": "Snippets colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.snippetFinalTabstopHighlightBackground",
+      "section": "Snippets colors",
+      "translucent": false
+    },
+    {
+      "key": "editor.snippetFinalTabstopHighlightBorder",
+      "section": "Snippets colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.arrayForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.booleanForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.classForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.colorForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.constantForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.constructorForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.enumeratorForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.enumeratorMemberForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.eventForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.fieldForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.fileForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.folderForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.functionForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.interfaceForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.keyForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.keywordForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.methodForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.moduleForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.namespaceForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.nullForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.numberForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.objectForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.operatorForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.packageForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.propertyForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.referenceForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.snippetForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.stringForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.structForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.textForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.typeParameterForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.unitForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "symbolIcon.variableForeground",
+      "section": "Symbol Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.breakpointForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.breakpointDisabledForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.breakpointUnverifiedForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.breakpointCurrentStackframeForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.breakpointStackframeForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.startForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.pauseForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.stopForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.disconnectForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.restartForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.stepOverForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.stepIntoForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.stepOutForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.continueForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugIcon.stepBackForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugConsole.infoForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugConsole.warningForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugConsole.errorForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugConsole.sourceForeground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "debugConsoleInputIcon.foreground",
+      "section": "Debug Icons colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.editorBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.cellBorderColor",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.cellHoverBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.cellInsertionIndicator",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.cellStatusBarItemHoverBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.cellToolbarSeparator",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.cellEditorBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.focusedCellBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.focusedCellBorder",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.focusedEditorBorder",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.inactiveFocusedCellBorder",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.inactiveSelectedCellBorder",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.outputContainerBackgroundColor",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.outputContainerBorderColor",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.selectedCellBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.selectedCellBorder",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebook.symbolHighlightBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebookScrollbarSlider.activeBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebookScrollbarSlider.background",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebookScrollbarSlider.hoverBackground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebookStatusErrorIcon.foreground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebookStatusRunningIcon.foreground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebookStatusSuccessIcon.foreground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "notebookEditorOverviewRuler.runningCellForeground",
+      "section": "Notebook colors",
+      "translucent": false
+    },
+    {
+      "key": "charts.foreground",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "charts.lines",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "charts.red",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "charts.blue",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "charts.yellow",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "charts.orange",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "charts.green",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "charts.purple",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "chart.line",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "chart.axis",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "chart.guide",
+      "section": "Chart colors",
+      "translucent": false
+    },
+    {
+      "key": "ports.iconRunningProcessForeground",
+      "section": "Ports colors",
+      "translucent": false
+    },
+    {
+      "key": "commentsView.resolvedIcon",
+      "section": "Comments View colors",
+      "translucent": false
+    },
+    {
+      "key": "commentsView.unresolvedIcon",
+      "section": "Comments View colors",
+      "translucent": false
+    },
+    {
+      "key": "actionBar.toggledBackground",
+      "section": "Action Bar colors",
+      "translucent": false
+    },
+    {
+      "key": "simpleFindWidget.sashBorder",
+      "section": "Simple Find Widget colors",
+      "translucent": false
+    },
+    {
+      "key": "gauge.background",
+      "section": "Gauge colors",
+      "translucent": false
+    },
+    {
+      "key": "gauge.foreground",
+      "section": "Gauge colors",
+      "translucent": false
+    },
+    {
+      "key": "gauge.border",
+      "section": "Gauge colors",
+      "translucent": false
+    },
+    {
+      "key": "gauge.warningBackground",
+      "section": "Gauge colors",
+      "translucent": false
+    },
+    {
+      "key": "gauge.warningForeground",
+      "section": "Gauge colors",
+      "translucent": false
+    },
+    {
+      "key": "gauge.errorBackground",
+      "section": "Gauge colors",
+      "translucent": false
+    },
+    {
+      "key": "gauge.errorForeground",
+      "section": "Gauge colors",
+      "translucent": false
+    },
+    {
+      "key": "markdownAlert.note.foreground",
+      "section": "Markdown",
+      "translucent": false
+    },
+    {
+      "key": "markdownAlert.tip.foreground",
+      "section": "Markdown",
+      "translucent": false
+    },
+    {
+      "key": "markdownAlert.important.foreground",
+      "section": "Markdown",
+      "translucent": false
+    },
+    {
+      "key": "markdownAlert.warning.foreground",
+      "section": "Markdown",
+      "translucent": false
+    },
+    {
+      "key": "markdownAlert.caution.foreground",
+      "section": "Markdown",
+      "translucent": false
+    },
+    {
+      "key": "agentSessionReadIndicator.foreground",
+      "section": "Agent Session colors",
+      "translucent": false
+    },
+    {
+      "key": "agentSessionSelectedBadge.border",
+      "section": "Agent Session colors",
+      "translucent": false
+    },
+    {
+      "key": "agentSessionSelectedUnfocusedBadge.border",
+      "section": "Agent Session colors",
+      "translucent": false
+    },
+    {
+      "key": "agentStatusIndicator.background",
+      "section": "Agent Session colors",
+      "translucent": false
+    },
+    {
+      "key": "aiCustomizationManagement.sashBorder",
+      "section": "Agent Session colors",
+      "translucent": false
+    }
+  ]
+}
