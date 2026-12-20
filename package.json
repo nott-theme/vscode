@@ -9,7 +9,7 @@
     "name": "NOTT",
     "url": "https://nottlab.org"
   },
-  "homepage": "https://nottlab.org/theme",
+  "homepage": "https://nottlab.org/theme/vscode",
   "repository": {
     "type": "git",
     "url": "https://github.com/nott-theme/vscode.git"
