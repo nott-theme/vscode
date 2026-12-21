@@ -50,7 +50,7 @@ codium --install-extension nott-theme.nott-theme
 2. In the Extensions view, open the **...** menu and choose **Install from VSIX...**, or run:
 
 ```sh
-code --install-extension nott-theme-1.0.0.vsix
+code --install-extension nott-theme-1.1.0.vsix
 ```
 
 ## Follow the system appearance
