@@ -1,7 +1,8 @@
 name: Release
 
-# Publishes to the Visual Studio Marketplace and Open VSX when a version tag
-# such as v1.0.0 is pushed. Needs the repository secrets VSCE_PAT and OVSX_PAT.
+# Packages the extension when a version tag such as v1.0.0 is pushed, attaches it to a
+# GitHub release, and publishes it to the Visual Studio Marketplace and Open VSX when the
+# repository secrets VSCE_PAT and OVSX_PAT are set. A store without its secret is skipped.
 
 on:
   push:
@@ -18,6 +19,9 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     environment: release
+    env:
+      VSCE_PAT: ${{ secrets.VSCE_PAT }}
+      OVSX_PAT: ${{ secrets.OVSX_PAT }}
     steps:
       - uses: actions/checkout@v7
 
@@ -47,14 +51,12 @@ jobs:
         run: npx vsce package --out "$VSIX"
 
       - name: Publish to the Visual Studio Marketplace
+        if: env.VSCE_PAT != ''
         run: npx vsce publish --packagePath "$VSIX"
-        env:
-          VSCE_PAT: ${{ secrets.VSCE_PAT }}
 
       - name: Publish to Open VSX
+        if: env.OVSX_PAT != ''
         run: npx ovsx publish "$VSIX"
-        env:
-          OVSX_PAT: ${{ secrets.OVSX_PAT }}
 
       - name: Attach the package to a GitHub release
         run: gh release create "$GITHUB_REF_NAME" "$VSIX" --title "$GITHUB_REF_NAME" --notes "Changes are listed in CHANGELOG.md."
