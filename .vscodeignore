@@ -1,4 +1,4 @@
-# The package holds the manifest, the two themes, the icon and the docs.
+# The package holds the manifest, the three themes, the icon and the docs.
 # README images are served from the repository.
 **
 !package.json
@@ -7,4 +7,5 @@
 !LICENSE
 !icon.png
 !themes/nott-color-theme.json
+!themes/rokkr-color-theme.json
 !themes/dagr-color-theme.json
