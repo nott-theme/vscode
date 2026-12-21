@@ -1,7 +1,7 @@
 {
   "name": "nott-theme",
   "displayName": "NOTT Theme",
-  "description": "Dark and light color themes from NOTT: Nótt for the night, Dagr for the day.",
+  "description": "Color themes from NOTT: Nótt for the night, Rökkr for the twilight, Dagr for the day.",
   "version": "1.0.0",
   "publisher": "nott-theme",
   "license": "MIT",
@@ -32,6 +32,8 @@
   "keywords": [
     "nott",
     "nótt",
+    "rökkr",
+    "rokkr",
     "dagr",
     "theme",
     "color theme",
@@ -49,6 +51,11 @@
         "label": "NOTT Nótt",
         "uiTheme": "vs-dark",
         "path": "./themes/nott-color-theme.json"
+      },
+      {
+        "label": "NOTT Rökkr",
+        "uiTheme": "vs-dark",
+        "path": "./themes/rokkr-color-theme.json"
       },
       {
         "label": "NOTT Dagr",

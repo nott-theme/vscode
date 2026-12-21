@@ -15,6 +15,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 export const VARIANTS = [
   { id: 'nott', name: 'NOTT Nótt', type: 'dark', file: 'themes/nott-color-theme.json' },
+  { id: 'rokkr', name: 'NOTT Rökkr', type: 'dark', file: 'themes/rokkr-color-theme.json' },
   { id: 'dagr', name: 'NOTT Dagr', type: 'light', file: 'themes/dagr-color-theme.json' },
 ];
 
@@ -27,7 +28,7 @@ function check(where, value) {
 }
 
 export function buildTheme(variant, palette = loadPalette()) {
-  const c = roles(palette, variant.id);
+  const c = roles(palette, variant.id, variant.type);
 
   const colors = workbench(c);
   for (const [key, value] of Object.entries(colors)) check(`${variant.id} colors.${key}`, value);

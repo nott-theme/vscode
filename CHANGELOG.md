@@ -2,6 +2,12 @@
 
 Changes to the NOTT Theme for Visual Studio Code. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- NOTT Rökkr, a graphite dark theme between Nótt and Dagr, on the greys of the NOTT console.
+
 ## [1.0.0] - 2026-12-19
 
 ### Added

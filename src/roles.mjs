@@ -15,6 +15,7 @@ const PRIMARY = '#DF274E';
 // Status colors shared with the NOTT console.
 const STATUS = {
   nott: { success: '#7DD3A8', warning: '#F0C36A', danger: '#FF8A8A' },
+  rokkr: { success: '#7DD3A8', warning: '#F0C36A', danger: '#FF8A8A' },
   dagr: { success: '#3F8F6B', warning: '#A87F2E', danger: '#C0504F' },
 };
 
@@ -24,9 +25,9 @@ function inkOn(fill, dark, light) {
   return contrast(dark, fill) >= contrast(light, fill) ? dark : light;
 }
 
-export default function roles(palette, variant) {
+export default function roles(palette, variant, type) {
   const p = palette.variants[variant];
-  const isDark = variant === 'nott';
+  const isDark = type === 'dark';
   const core = palette.core;
   const status = STATUS[variant];
   const darkInk = isDark ? p.night : p.fg;
